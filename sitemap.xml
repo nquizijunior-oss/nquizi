@@ -1,6 +1,27 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://nquizi.vercel.app/</loc>
-  </url>
-</urlset>
+\<?xml version="1.0" encoding="UTF-8"?>
+
+\<urlset xmlns="[http://www.sitemaps.org/schemas/sitemap/0.9](http://www.sitemaps.org/schemas/sitemap/0.9)">
+
+&#x20; \<url>
+&#x20;   \<loc>[https://nquizi.vercel.app/](https://nquizi.vercel.app/)\</loc>
+&#x20; \</url>
+
+&#x20; \<url>
+&#x20;   \<loc>[https://nquizi.vercel.app/work.html](https://nquizi.vercel.app/work.html)\</loc>
+&#x20; \</url>
+
+&#x20; \<url>     \<loc>[https://nquizi.vercel.app/work/brand-identity.html](https://nquizi.vercel.app/work/brand-identity.html)\</loc>   \</url>
+
+&#x20; \<url>     \<loc>[https://nquizi.vercel.app/work/social-media-design.html](https://nquizi.vercel.app/work/social-media-design.html)\</loc>   \</url>
+
+&#x20; \<url>     \<loc>[https://nquizi.vercel.app/work/advertising-campaigns.html](https://nquizi.vercel.app/work/advertising-campaigns.html)\</loc>   \</url>
+
+&#x20; \<url>     \<loc>[https://nquizi.vercel.app/work/print-outdoor-design.html](https://nquizi.vercel.app/work/print-outdoor-design.html)\</loc>   \</url>
+
+&#x20; \<url>     \<loc>[https://nquizi.vercel.app/services.html](https://nquizi.vercel.app/services.html)\</loc>   \</url>
+
+&#x20; \<url>     \<loc>[https://nquizi.vercel.app/about.html](https://nquizi.vercel.app/about.html)\</loc>   \</url>
+
+&#x20; \<url>     \<loc>[https://nquizi.vercel.app/contact.html](https://nquizi.vercel.app/contact.html)\</loc>   \</url>
+
+\</urlset>
